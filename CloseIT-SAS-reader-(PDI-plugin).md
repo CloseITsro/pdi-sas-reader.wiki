@@ -16,7 +16,7 @@ You can specify your own order of output columns that is independent on the orig
 
 #### Output data type change
 
-Plugin will suggest you an appropriate kettle data type to transform source SAS data into. If you select __Prefer BigNumber over Number__ , than the fields with possible kettle __Number__ data type are replaced with __BigNumber__ field.
+Plugin will suggest you an appropriate kettle data type to transform source SAS data into. If you select _Prefer BigNumber over Number_ , than the fields with possible kettle _Number_ data type are replaced with _BigNumber_ field.
 
 ## Usage
 
