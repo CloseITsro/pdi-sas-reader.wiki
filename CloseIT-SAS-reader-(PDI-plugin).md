@@ -21,11 +21,17 @@ Plugin will suggest you an appropriate kettle data type to transform source SAS 
 ## Usage
 
 ### Installation
-
+#### Pentaho Marketplace
 First, you will need to install the plugin to PDI. To do this, you can use Pentaho [Marketplace](http://www.pentaho.com/marketplace/). 
 Marketplace should be available from your PDI Spoon. 
 
 Go to _Tools/Marketplace_ and the Marketplace should start.
+
+#### Manual
+
+Build script using Maven and install it manually. 
+
+Run `maven package` to get the pdi-sas-reader.zip. Then copy content of a file to your _data-integration/plugins_ folder.
 
 ## License
 
