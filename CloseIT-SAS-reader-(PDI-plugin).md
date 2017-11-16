@@ -20,6 +20,8 @@ Plugin will suggest you an appropriate kettle data type to transform source SAS 
 
 ## Usage
 
+### Installation
+
 First, you will need to install the plugin to PDI. To do this, you can use Pentaho [Marketplace](http://www.pentaho.com/marketplace/). 
 Marketplace should be available from your PDI Spoon. 
 
