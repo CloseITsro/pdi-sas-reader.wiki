@@ -29,7 +29,7 @@ Go to _Tools/Marketplace_ and the Marketplace should start.
 
 #### Manual
 
-Build script using Maven and install it manually. 
+Build plugin using Maven and install it manually. 
 
 Run `maven package` to get the pdi-sas-reader.zip. Then copy content of a file to your _data-integration/plugins_ folder.
 
