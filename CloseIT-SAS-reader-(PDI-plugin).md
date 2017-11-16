@@ -19,3 +19,10 @@ You can specify your own order of output columns that is independent on the orig
 Plugin will suggest you an appropriate kettle data type to transform source SAS data into. 
 
 
+## License
+
+Parso is free software: You can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; version 3 of the License.
+
+This program is distributed WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU General Public License for more details.
+
+You should receive a copy of the GNU General Public License along with this program. If you did not, please see http://www.gnu.org/licenses/.
