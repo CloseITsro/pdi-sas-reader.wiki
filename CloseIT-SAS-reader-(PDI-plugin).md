@@ -1,6 +1,6 @@
 ## Description
 
-CloseIT SAS reader is a PDI step plugin intended for reading data from SAS files (sas7bdat). It is based on the [Parso library](https://github.com/epam/parso) .
+CloseIT SAS reader is a PDI step plugin intended for reading data from SAS files (sas7bdat). It is based on the [Parso library](https://github.com/epam/parso). Plugin was tested with PDI 7.0.
 
 #### Support compressed SAS files
 
@@ -18,6 +18,10 @@ You can specify your own order of output columns that is independent on the orig
 
 Plugin will suggest you an appropriate kettle data type to transform source SAS data into. 
 
+## Usage
+
+First, you will need to install the plugin to PDI. To do this, you can use Pentaho [Marketplace](http://www.pentaho.com/marketplace/). 
+Marketplace should be available from your PDI Spoon. Go to __ Tools/Marketplace __ and the Marketplace should start.
 
 ## License
 
